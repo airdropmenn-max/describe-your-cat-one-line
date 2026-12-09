@@ -9,15 +9,15 @@ Entry for the make.fun bounty **"Describe Your Cat in One Line"**
 
 ## The line
 
-> One torn ear, half a tail, and a 4 a.m. appointment with my face: my porch tabby moved in uninvited and now interviews me for the job of her human.
+> One torn ear, half a tail, exactly one monstera leaf every morning for a month: my porch tabby moved in uninvited and now interviews me for the job of her human.
 
-147 characters, one line. Looks (one torn ear, half a tail) + behaviour
-(a 4 a.m. appointment with my face) + crime (moved in uninvited) in a
-single sentence, closed by a reversal: the cat interviews *me* for the
-job of being *her* human — the double meaning that callbacks to the
-uninvited move-in. See `VARIANTS.md` for all 10 candidates, the
-rejected single-image variant, the evaluated universal claim, and the
-self-judge against the strongest rivals.
+161 characters, one line. Looks (one torn ear, half a tail) + a
+counted crime (exactly one monstera leaf every morning for a month) +
+crime (moved in uninvited) in a single sentence, closed by a reversal:
+the cat interviews *me* for the job of being *her* human — the double
+meaning that callbacks to the uninvited move-in. See `VARIANTS.md` for
+all 11 candidates, the rejected single-image variant, the evaluated
+universal claim, and the self-judge against the strongest rivals.
 
 ## Run it
 

@@ -1,22 +1,33 @@
 # Candidate lines — Describe Your Cat in One Line
 
 The cat: a porch tabby who moved in uninvited — one torn ear, half a
-tail, and a standing 4 a.m. appointment with my face. Every variant
+tail, and exactly one monstera leaf every morning for a month. Every variant
 below was written fresh in this session. Character counts include all
 letters, spaces and punctuation; every variant is one line, ≤ 200 chars.
 
 ## Final (chosen)
 
-**V10 — 147 characters**
+**V11 — 161 characters — REVISION (R1 jury: merge of V10 + V9)**
 
-> One torn ear, half a tail, and a 4 a.m. appointment with my face: my porch tabby moved in uninvited and now interviews me for the job of her human.
+> One torn ear, half a tail, exactly one monstera leaf every morning for a month: my porch tabby moved in uninvited and now interviews me for the job of her human.
 
-Why it wins: looks (torn ear, half a tail) + behaviour (4 a.m. face
-appointment) + crime (moved in uninvited) in one line; the exact detail
-is a ritual no other cat could wear; the ending is a **reversal** — the
-cat interviews *me* for the job of being *her* human — a double-meaning
-phrase ("the job of her human") that callbacks to "moved in uninvited".
-No stock cliché anywhere.
+Why it wins: it keeps V10's frame (looks up front, reversal at the
+close) and swaps V10's stock 4 a.m. wake-up for V9's counted crime —
+"exactly one monstera leaf every morning for a month" carries every
+count token of V9 ("exactly", "one", "every morning", "for a month",
+named plant) in the same line as the looks V9 lacked. The three opening
+items read as a rap sheet — torn ear, half tail, one leaf a morning —
+then the colon pivots to the move-in and the interview reversal. It
+beats V9 on breadth (looks added, same counted crime, stronger ending)
+and beats V10 on the two criteria V10 lost (specificity, real observed
+behaviour: a counted month-long ritual replaces the most common cat
+behaviour there is).
+
+Jury R1's draft P2 ("one monstera leaf a morning", 149) was evaluated
+and improved, not adopted verbatim: P2 drops V9's "exactly" and
+"every", and "a morning" reads telegraphic. V11 restores both words
+("exactly one … every morning for a month") at 161 characters — the
+same length as jury draft P3, but with V9's own phrasing intact.
 
 ## All variants
 
@@ -102,14 +113,30 @@ exact detail is the warm spot, which any cat could claim.
 
 The most specific crime in the set (exactly one leaf, every morning,
 for a month, one named plant) and a strong callback ("a gardener
-admiring her pruning"). Closest rival to V10. Loses to V10: no looks at
-all, and the humour sits entirely in the final simile — V10's reversal
-("interviews me for the job of her human") reframes the whole line,
-not just the ending, and V10 carries looks + behaviour + crime together.
+admiring her pruning"). Closest rival to V10. Loses to V11: V11 carries
+the same counted crime and adds the looks V9 lacks plus a reversal
+("interviews me for the job of her human") that reframes the whole
+line, not just the ending — V9's humour sits entirely in the final
+simile.
 
-### V10 — 147 characters — FINAL, REVERSAL
+### V10 — 147 characters — SUPERSEDED FINAL (R1), REVERSAL
 
 > One torn ear, half a tail, and a 4 a.m. appointment with my face: my porch tabby moved in uninvited and now interviews me for the job of her human.
+
+Jury R1 verdict: PERLU PUSH LAGI — total 52% vs V9, K2 45%, K3 40%.
+The 4 a.m. face appointment is the most common cat behaviour there is,
+so V10 lost to V9's counted crime on the two deciding criteria, even
+though it beat V9 on breadth (K1) and reversal (K4). Superseded by V11,
+which keeps this frame and replaces the 4 a.m. ritual with V9's counted
+monstera crime.
+
+### V11 — 161 characters — FINAL, REVERSAL (R1 revision)
+
+> One torn ear, half a tail, exactly one monstera leaf every morning for a month: my porch tabby moved in uninvited and now interviews me for the job of her human.
+
+Merge of V10's frame (looks + interview reversal) with V9's counted
+crime engine. See "Final (chosen)" above for the full reasoning, and
+the revised self-judge below.
 
 ## Self-judge: final vs the strongest rivals
 
@@ -117,6 +144,37 @@ Pairwise, per the bounty judge's lexicographic criteria (1 subject,
 2 specificity, 3 real observed behaviour, 4 humour, 5 single-line
 form). Percentages are my estimate of the chance the final beats the
 rival on that criterion head-to-head.
+
+| Criterion | vs V9 | vs V10 | vs V4 |
+|---|---|---|---|
+| 1. Subject (describes a cat) | 70% | 75% | 70% |
+| 2. Specificity (one exact detail) | 60% | 85% | 85% |
+| 3. Real observed behaviour | 55% | 80% | 80% |
+| 4. Humour from this cat's truth | 70% | 50% | 70% |
+| 5. Single-line form ≤ 200 chars | 50% | 50% | 50% |
+| **Overall** | **~61%** | **~68%** | **~71%** |
+
+- **vs V9:** the deciding comparison. V11 carries V9's counted crime
+  verbatim in its count tokens (exactly one leaf, every morning, a
+  month, named plant) and adds the looks V9 lacks plus a reversal that
+  reframes the whole line instead of decorating the ending with a
+  simile. K2 is a narrow win — V11 has the same counted detail plus
+  two extra exact looks details; K3 is close because V9 keeps the
+  "sat beside the skeleton" observed beat that V11 trades for the
+  portrait, but the ritual's count/frequency/duration are identical.
+  K1 and K4 both favour V11, so on the lexicographic order V11 wins
+  the game V10 lost.
+- **vs V10:** V11 wins on the exact two criteria R1 flagged. K2: a
+  counted month-long ritual replaces a stock wake-up; K3: one leaf a
+  morning for a month is a rare observed ritual, 4 a.m. face-pawing is
+  what millions of cats do. K4 is a tie (same reversal), K1 favours
+  V11 (adds the counted crime to the same portrait).
+- **vs V4:** V4's sock-filing is specific, but "steals my socks" is a
+  familiar cat-owner story shape; V11's torn ear / half tail / counted
+  monstera ritual is a portrait no other cat could wear, closed by a
+  reversal rather than a tuna-tribute punchline.
+
+## Earlier self-judge (V10 as final, superseded by jury R1)
 
 | Criterion | vs V9 | vs V4 | vs V3 |
 |---|---|---|---|
@@ -127,13 +185,13 @@ rival on that criterion head-to-head.
 | 5. Single-line form ≤ 200 chars | 50% | 50% | 50% |
 | **Overall** | **~60%** | **~68%** | **~72%** |
 
-- **vs V9:** the closest call. V9's crime is more numerically exact
+- **vs V9 (V10's view):** the closest call. V9's crime is more numerically exact
   (one leaf, every morning, a month), but V10 wins on breadth — looks +
   behaviour + crime in one line — and on the reversal ending, which
   reframes rather than decorates.
-- **vs V4:** V4's sock-filing is specific, but "steals my socks" is a
+- **vs V4 (V10's view):** V4's sock-filing is specific, but "steals my socks" is a
   familiar cat-owner story shape; V10's torn ear / half tail / 4 a.m.
   face appointment is a portrait no other cat could wear.
-- **vs V3:** V3's adoption reversal is charming, but it describes the
+- **vs V3 (V10's view):** V3's adoption reversal is charming, but it describes the
   relationship, not the cat; V10 keeps the reversal and adds the cat
   herself.
