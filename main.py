@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Describe Your Cat in One Line — make.fun entry.
 
-Writes one line (161 characters) describing a porch tabby through one
+Writes one line (191 characters) describing a porch tabby through one
 exact detail no other cat could wear: one torn ear, half a tail, and
-exactly one monstera leaf every morning for a month — then the
-reversal, the cat interviewing me for the job of being her human.
+exactly one monstera leaf every morning for a month — then she sat by
+the skeleton — then the reversal, the cat interviewing me for the job
+of being her human.
 
 Standard library only. No input files, no network, no randomness: the
 line is a constant, so every run writes byte-identical output.
@@ -19,8 +20,8 @@ import sys
 
 LINE = (
     "One torn ear, half a tail, exactly one monstera leaf every morning "
-    "for a month: my porch tabby moved in uninvited and now interviews "
-    "me for the job of her human."
+    "for a month, then she sat by the skeleton: my porch tabby moved in "
+    "uninvited and now interviews me for the job of her human."
 )
 
 

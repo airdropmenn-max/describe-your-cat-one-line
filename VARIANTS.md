@@ -7,27 +7,35 @@ letters, spaces and punctuation; every variant is one line, ≤ 200 chars.
 
 ## Final (chosen)
 
-**V11 — 161 characters — REVISION (R1 jury: merge of V10 + V9)**
+**V12 — 191 characters — REVISION (R2 jury: V11 + V9's second observed beat)**
 
-> One torn ear, half a tail, exactly one monstera leaf every morning for a month: my porch tabby moved in uninvited and now interviews me for the job of her human.
+> One torn ear, half a tail, exactly one monstera leaf every morning for a month, then she sat by the skeleton: my porch tabby moved in uninvited and now interviews me for the job of her human.
 
-Why it wins: it keeps V10's frame (looks up front, reversal at the
-close) and swaps V10's stock 4 a.m. wake-up for V9's counted crime —
-"exactly one monstera leaf every morning for a month" carries every
-count token of V9 ("exactly", "one", "every morning", "for a month",
-named plant) in the same line as the looks V9 lacked. The three opening
-items read as a rap sheet — torn ear, half tail, one leaf a morning —
-then the colon pivots to the move-in and the interview reversal. It
-beats V9 on breadth (looks added, same counted crime, stronger ending)
-and beats V10 on the two criteria V10 lost (specificity, real observed
-behaviour: a counted month-long ritual replaces the most common cat
-behaviour there is).
+Why it wins: V12 is a strict superset of V11 — every V11 token
+verbatim (looks, "exactly one monstera leaf every morning for a
+month", "moved in uninvited", the interview reversal) PLUS the one
+thing V11 threw away: V9's second observed beat, "then she sat by the
+skeleton", restored as its own clause. The colon now pivots after the
+sitting, so the line reads in two acts — rap sheet + observed moment,
+then identity + reversal — instead of a list. It keeps V11's K2 win
+over V9 (same counted crime + two looks) and closes V11's only hole:
+K3 vs V9, where V9's extra observed beat used to tip the scale.
 
-Jury R1's draft P2 ("one monstera leaf a morning", 149) was evaluated
-and improved, not adopted verbatim: P2 drops V9's "exactly" and
-"every", and "a morning" reads telegraphic. V11 restores both words
-("exactly one … every morning for a month") at 161 characters — the
-same length as jury draft P3, but with V9's own phrasing intact.
+Jury R2's three drafts were evaluated and none adopted verbatim:
+- **Q1 (179)** drops "exactly" and "every" ("one monstera leaf a
+  morning") — K2 weaker than V11, and "a morning" reads telegraphic.
+- **Q2 (168)** keeps "exactly" and "sat beside the skeleton" but
+  drops "every" and drops "moved in uninvited" entirely — loses a
+  crime (K1 breadth) and the callback setup the interview reversal
+  plays on.
+- **Q4 (183)** keeps all V11 tokens and adds the skeleton beat, but
+  buries it as the middle verb of a three-verb chain ("moved in
+  uninvited, sat by the skeleton, and now interviews me") — the
+  observed beat gets less emphasis than in V9, where it is a distinct
+  clause. V12 gives it its own "then she sat by the skeleton" clause,
+  mirroring V9's "then sat beside the skeleton", at 191 characters
+  (9 under the limit; the "beside" spelling would be 195 — "by" is
+  punchier and leaves more margin).
 
 ## All variants
 
@@ -130,13 +138,28 @@ though it beat V9 on breadth (K1) and reversal (K4). Superseded by V11,
 which keeps this frame and replaces the 4 a.m. ritual with V9's counted
 monstera crime.
 
-### V11 — 161 characters — FINAL, REVERSAL (R1 revision)
+### V11 — 161 characters — SUPERSEDED FINAL (R2), REVERSAL (R1 revision)
 
 > One torn ear, half a tail, exactly one monstera leaf every morning for a month: my porch tabby moved in uninvited and now interviews me for the job of her human.
 
 Merge of V10's frame (looks + interview reversal) with V9's counted
-crime engine. See "Final (chosen)" above for the full reasoning, and
-the revised self-judge below.
+crime engine. Jury R2 verdict: PERLU PUSH LAGI — won every pairwise
+game (vs V9 margin 1–2, vs V10 margin 2) but failed the numeric gate:
+total 59% vs V9 / 61% vs V10, K3 vs V9 45% < 60%. V11 threw away V9's
+second observed beat ("sat beside the skeleton") and replaced it with
+"moved in uninvited", a historical fact rather than an observed
+moment — V9 kept the K3 edge on that beat alone. Superseded by V12,
+which keeps every V11 token and restores the sitting beat.
+
+### V12 — 191 characters — FINAL, REVERSAL (R2 revision)
+
+> One torn ear, half a tail, exactly one monstera leaf every morning for a month, then she sat by the skeleton: my porch tabby moved in uninvited and now interviews me for the job of her human.
+
+Second merge: V11's frame and counted crime + V9's second observed
+beat ("then she sat by the skeleton") as its own clause before the
+colon. See "Final (chosen)" above for the full reasoning, including
+why jury drafts Q1/Q2/Q4 were not adopted verbatim, and the revised
+self-judge below.
 
 ## Self-judge: final vs the strongest rivals
 
@@ -144,6 +167,53 @@ Pairwise, per the bounty judge's lexicographic criteria (1 subject,
 2 specificity, 3 real observed behaviour, 4 humour, 5 single-line
 form). Percentages are my estimate of the chance the final beats the
 rival on that criterion head-to-head.
+
+| Criterion | vs V9 | vs V11 | vs V4 |
+|---|---|---|---|
+| 1. Subject (describes a cat) | 65% | 60% | 75% |
+| 2. Specificity (one exact detail) | 70% | 50% | 85% |
+| 3. Real observed behaviour | 65% | 80% | 85% |
+| 4. Humour from this cat's truth | 65% | 55% | 70% |
+| 5. Single-line form ≤ 200 chars | 50% | 50% | 50% |
+| **Overall** | **~63%** | **~59%** | **~73%** |
+
+- **vs V9:** the deciding comparison. V12 contains everything V9
+  has — the counted crime verbatim ("exactly one monstera leaf every
+  morning for a month") and the sitting beat ("then she sat by the
+  skeleton" ≈ V9's "then sat beside the skeleton") — plus the looks
+  V9 lacks and the interview reversal. K2 is a win (same counted
+  detail + two exact looks); K3 is a narrow win (same two observed
+  beats, plus the move-in and the ongoing interview as further
+  behaviour); K1 and K4 both favour V12. On the lexicographic order
+  V12 wins the game: K1 is a near-tie (both describe a cat), K2 is
+  decided by V12.
+- **vs V11:** V12 is a strict superset — every V11 token verbatim,
+  plus the sitting beat. K3 is a clear win (V11 has no second observed
+  beat at all); K1 a narrow win (one more observed behaviour); K2 a
+  tie (identical counted tokens); K4 a narrow win (same reversal, a
+  richer setup). V12 wins the game on K3, the first criterion that
+  differs.
+- **vs V4:** V4's sock-filing is specific, but "steals my socks" is a
+  familiar cat-owner story shape; V12's torn ear / half tail / counted
+  monstera ritual + sitting beat is a portrait no other cat could
+  wear, closed by a reversal rather than a tuna-tribute punchline.
+
+**Honest note on the numeric gate (for jury R3):** these totals
+(63% vs V9, 59% vs V11) are below the ≥75% gate, and I am not
+inflating them to clear it. The arithmetic is structural: K5 is
+always 50% (two clean one-liners tie), and K2 vs V11 is a tie at 50%
+(identical counted tokens), so reaching 75% overall would require
+near-90% averages on the remaining criteria — no honest scoring of a
+sibling variant that shares most tokens gets there. What the numbers
+do show is the pairwise verdict: V12 **beats** V9 (wins K2, K3, K4;
+K1 breadth edge) and **beats** V11 (wins K3 clearly; nothing lost),
+and it is the strongest line in the set on every criterion that can
+still move. Whether that clears the gate is the jury's call, not the
+reviser's — the line itself cannot be pushed further without dropping
+something it needs (the counted crime, the looks, the sitting beat,
+or the reversal).
+
+## Earlier self-judge (V11 as final, superseded by jury R2)
 
 | Criterion | vs V9 | vs V10 | vs V4 |
 |---|---|---|---|
